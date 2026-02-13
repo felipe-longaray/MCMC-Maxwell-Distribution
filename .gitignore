@@ -1,0 +1,17 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+
+# Ignore large data files or simulation outputs
+*.csv
+*.dat
+*.txt
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
