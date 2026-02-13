@@ -24,3 +24,8 @@ Where $\delta$ relates to the thermodynamic temperature and particle mass ($\del
 ## Dependencies
 * `numpy`
 * `matplotlib`
+
+## Author
+**Felipe Longaray Kadel**
+*Materials Engineering Undergraduate - UFRGS*
+* felipe.longaray@ufrgs.br
